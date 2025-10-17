@@ -73,6 +73,8 @@ interface WeatherEntityAttributes extends HassEntityAttributeBase {
   temperature_unit: string;
   visibility_unit: string;
   wind_speed_unit: string;
+  sunrise?: string;
+  sunset?: string;
 }
 
 export interface ForecastEvent {
